@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ordering.Core", "Ordering.Core\Ordering.Core.csproj", "{8C52298A-3577-4BE5-99E4-6C21520A252A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ordering.Application", "Ordering.Application\Ordering.Application.csproj", "{4F029A6B-ECE9-4B61-A189-5E2275C2D0BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ordering.Infrastructure", "Ordering.Infrastructure\Ordering.Infrastructure.csproj", "{F3FBC43F-5D78-4BA0-A50C-A4A6BE0558B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ordering.API", "Ordering.API\Ordering.API.csproj", "{F1BE991E-4B91-4772-85CB-C1B640C4FDD0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{054AC08B-6184-43C4-9D98-A4AE19A46506}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C52298A-3577-4BE5-99E4-6C21520A252A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C52298A-3577-4BE5-99E4-6C21520A252A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C52298A-3577-4BE5-99E4-6C21520A252A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C52298A-3577-4BE5-99E4-6C21520A252A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F029A6B-ECE9-4B61-A189-5E2275C2D0BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F029A6B-ECE9-4B61-A189-5E2275C2D0BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F029A6B-ECE9-4B61-A189-5E2275C2D0BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F029A6B-ECE9-4B61-A189-5E2275C2D0BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3FBC43F-5D78-4BA0-A50C-A4A6BE0558B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3FBC43F-5D78-4BA0-A50C-A4A6BE0558B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3FBC43F-5D78-4BA0-A50C-A4A6BE0558B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3FBC43F-5D78-4BA0-A50C-A4A6BE0558B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1BE991E-4B91-4772-85CB-C1B640C4FDD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1BE991E-4B91-4772-85CB-C1B640C4FDD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1BE991E-4B91-4772-85CB-C1B640C4FDD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1BE991E-4B91-4772-85CB-C1B640C4FDD0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

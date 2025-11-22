@@ -1,0 +1,7 @@
+﻿services:
+  ordering.api:
+    image: ordering.api
+    build:
+      context: .
+      dockerfile: Ordering.API/Dockerfile
+
